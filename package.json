@@ -1,0 +1,15 @@
+{
+  "name": "v2.0-application-agrivoltaic",
+  "version": "1.0.0",
+  "description": "Calculation of water saving possible with agrivoltaic",
+  "main": "main.js",
+"scripts": {
+  "start": "electron .",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^37.2.6"
+  }
+}

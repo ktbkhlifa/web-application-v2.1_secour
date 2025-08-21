@@ -1,0 +1,43 @@
+{
+    "window_title": "Strumento di Simulazione Agrivoltaica",
+    "simulation_parameters": "Parametri di Simulazione",
+    "coordinates_location": "1. Coordinate e Posizione",
+    "pv_system_design": "2. Progettazione Sistema FV",
+    "crop_requirements": "3. Requisiti della Coltura",
+    "simulation_mode": "4. Modalità di Simulazione",
+    "optimization_mode": "Trova Pitch Ottimale",
+    "custom_pitch_mode": "Simula Pitch Personalizzato",
+    "run_simulation": "Esegui Simulazione",
+    "language": "Lingua",
+
+    "opt_results_title": "RISULTATI OTTIMIZZAZIONE",
+    "single_results_title": "RISULTATI SIMULAZIONE PER PITCH =",
+
+    "water_comment_title": "💡 Analisi Risparmio Idrico:",
+    "dli_comment_title": "💡 Analisi Luce (DLI):",
+    "temp_comment_title": "💡 Analisi Temperatura:",
+
+    "metric_opt_pitch": "✅ Pitch Ottimale",
+    "metric_max_savings": "💧 Risparmio Idrico Massimo",
+    "metric_water_savings": "💧 Risparmio Idrico Annuale",
+    "metric_dli_agri": "☀️ DLI sotto i Pannelli",
+    "metric_dli_open": "   (DLI in Campo Aperto)",
+    "metric_peak_temp_agri": "🌡️ Temp. Massima Estiva sotto i Pannelli",
+    "metric_peak_temp_open": "   (Temp. Massima Estiva in Campo Aperto)",
+
+    "graph_title_opt": "Risultati Ottimizzazione",
+    "graph_title_irradiance": "Irradianza Solstizio d'Estate",
+    "graph_title_peak_temp": "Temperatura Giorno più Caldo",
+    "graph_title_peak_temp_on_date": "Profilo Temperatura nel Giorno più Caldo ({date})",
+    "graph_title_monthly_water": "Risparmio Idrico Mensile",
+    "graph_title_cumulative_water": "Risparmio Idrico Annuale Cumulativo",
+
+    "graph_legend_opt_savings": "Risparmio Simulato",
+    "graph_legend_opt_pitch": "Pitch Ottimale",
+    "graph_legend_open_field_ghi": "GHI Campo Aperto",
+    "graph_legend_agri_ghi": "GHI Agrivoltaico (Pitch = {pitch}m)",
+    "graph_legend_open_field_temp": "Temperatura Campo Aperto",
+    "graph_legend_agri_temp": "Temperatura Agrivoltaico",
+    "graph_legend_water_saved": "Acqua Risparmiata (mm)",
+    "graph_legend_total_water_saved": "Acqua Totale Risparmiata (mm)"
+}
